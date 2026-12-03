@@ -23,54 +23,6 @@
     ],
     "max_context_length": 400000
   },
-  "gpt-5": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "max_context_length": 400000
-  },
-  "gpt-5-mini": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "max_context_length": 400000
-  },
-  "gpt-5-nano": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "max_context_length": 400000
-  },
-  "o3": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "max_context_length": 200000
-  },
-  "o3-mini": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "max_context_length": 200000
-  },
-  "o4-mini": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "max_context_length": 200000
-  },
   "gpt-4.1": {
     "provider_type": "OPENAI",
     "supported_modalities": [
@@ -87,20 +39,11 @@
     ],
     "max_context_length": 1047576
   },
-  "gpt-4.1-nano": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "max_context_length": 1047576
-  },
   "gpt-4o": {
     "provider_type": "OPENAI",
     "supported_modalities": [
       "TEXT",
-      "IMAGE",
-      "AUDIO"
+      "IMAGE"
     ],
     "max_context_length": 128000
   },
@@ -108,32 +51,9 @@
     "provider_type": "OPENAI",
     "supported_modalities": [
       "TEXT",
-      "IMAGE",
-      "AUDIO"
-    ],
-    "max_context_length": 128000
-  },
-  "gpt-4-turbo": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT",
       "IMAGE"
     ],
     "max_context_length": 128000
-  },
-  "gpt-3.5-turbo": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT"
-    ],
-    "max_context_length": 16385
-  },
-  "o1": {
-    "provider_type": "OPENAI",
-    "supported_modalities": [
-      "TEXT"
-    ],
-    "max_context_length": 200000
   },
   "qwen-max": {
     "provider_type": "DASHSCOPE",
@@ -281,6 +201,30 @@
       "TEXT"
     ],
     "max_context_length": 1048576
+  },
+  "gpt-6.2-astra": {
+    "provider_type": "OPENAI",
+    "supported_modalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "max_context_length": 1050000
+  },
+  "gpt-6.2-sol": {
+    "provider_type": "OPENAI",
+    "supported_modalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "max_context_length": 1050000
+  },
+  "gpt-6.1-terra": {
+    "provider_type": "OPENAI",
+    "supported_modalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "max_context_length": 1050000
   },
   "gpt-6.1-sol": {
     "provider_type": "OPENAI",

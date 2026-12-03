@@ -62,8 +62,7 @@ public abstract class AsyncLlmsAPIBase {
      *     "providerType": "OPENAI",
      *     "supportedModalities": [
      *       "TEXT",
-     *       "IMAGE",
-     *       "AUDIO"
+     *       "IMAGE"
      *     ],
      *     "maxContextLength": 128000,
      *     "endpointUrl": "https://api.openai.com/v1"

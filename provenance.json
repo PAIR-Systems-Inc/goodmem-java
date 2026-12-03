@@ -1,8 +1,8 @@
 {
-  "coordinates": "ai.pairsys:goodmem-java:0.2.15",
-  "source_url": "https://repo.maven.apache.org/maven2/ai/pairsys/goodmem-java/0.2.15/goodmem-java-0.2.15-sources.jar",
-  "source_sha256": "e0bdf4ca1c64531cd92c10578ae64cbcbbad86292201d8fcbaf7651d00d2b331",
-  "pom_url": "https://repo.maven.apache.org/maven2/ai/pairsys/goodmem-java/0.2.15/goodmem-java-0.2.15.pom",
-  "pom_sha256": "4dd988350e4ed211e0ccae1e7f30fb96bd4e1c77e191deededa583c91c33b9b5",
+  "coordinates": "ai.pairsys:goodmem-java:0.2.16",
+  "source_url": "https://repo.maven.apache.org/maven2/ai/pairsys/goodmem-java/0.2.16/goodmem-java-0.2.16-sources.jar",
+  "source_sha256": "b299a9d9dde1f6db4d0e536d3cb33e22b6ecc6f3391750f6b5fcac1d568a2ede",
+  "pom_url": "https://repo.maven.apache.org/maven2/ai/pairsys/goodmem-java/0.2.16/goodmem-java-0.2.16.pom",
+  "pom_sha256": "7a89019cb6ffc571807033e9aa6329d5fc64503f80b1dd33c56a97d3508787f2",
   "java_files": 353
 }

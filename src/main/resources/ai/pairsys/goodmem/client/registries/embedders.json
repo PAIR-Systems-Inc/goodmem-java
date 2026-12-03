@@ -27,6 +27,44 @@
     ],
     "max_sequence_length": 8192
   },
+  "embed-v5.0-pro": {
+    "provider_type": "COHERE",
+    "dimensions": {
+      "default": 1536,
+      "allowed": [
+        256,
+        512,
+        768,
+        1024,
+        1536,
+        2048
+      ]
+    },
+    "supported_modalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "max_sequence_length": 128000
+  },
+  "embed-v5.0-fast": {
+    "provider_type": "COHERE",
+    "dimensions": {
+      "default": 1536,
+      "allowed": [
+        256,
+        512,
+        768,
+        1024,
+        1536,
+        2048
+      ]
+    },
+    "supported_modalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "max_sequence_length": 128000
+  },
   "embed-v4.0": {
     "provider_type": "COHERE",
     "dimensions": {
